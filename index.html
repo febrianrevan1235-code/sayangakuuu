@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coconad 🍓</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #fff0f3, #ffd6df);
+            color: #7a1830;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Dekorasi strawberry */
+        .strawberry {
+            position: fixed;
+            font-size: 45px;
+            animation: float 5s ease-in-out infinite;
+            z-index: 0;
+            opacity: 0.8;
+        }
+
+        .s1 {
+            top: 10%;
+            left: 7%;
+        }
+
+        .s2 {
+            top: 25%;
+            right: 8%;
+            animation-delay: 1s;
+        }
+
+        .s3 {
+            bottom: 15%;
+            left: 12%;
+            animation-delay: 2s;
+        }
+
+        .s4 {
+            bottom: 8%;
+            right: 15%;
+            animation-delay: 3s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(-5deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(5deg);
+            }
+        }
+
+        /* Container utama */
+        .container {
+            position: relative;
+            z-index: 1;
+            width: 90%;
+            max-width: 900px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero .icon {
+            font-size: 80px;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.15);
+            }
+        }
+
+        .hero h1 {
+            font-size: 70px;
+            color: #d91e48;
+            font-family: Georgia, serif;
+            text-shadow: 3px 3px #ffffff;
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            margin-top: 10px;
+            color: #a51e3d;
+        }
+
+        .hero p {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #6d2638;
+        }
+
+        /* Card romantis */
+        .card {
+            background: rgba(255, 255, 255, 0.8);
+            border: 2px solid #ff9fb5;
+            border-radius: 30px;
+            padding: 45px;
+            margin-top: 30px;
+            box-shadow: 0 15px 40px rgba(180, 30, 70, 0.15);
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #d91e48;
+            font-family: Georgia, serif;
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .card p {
+            font-size: 18px;
+            line-height: 1.9;
+            color: #66303d;
+        }
+
+        .highlight {
+            color: #d91e48;
+            font-weight: bold;
+        }
+
+        /* Quote */
+        .quote {
+            margin-top: 30px;
+            padding: 25px;
+            background: #ffe1e8;
+            border-radius: 20px;
+            font-family: Georgia, serif;
+            font-size: 21px;
+            font-style: italic;
+            color: #a51e3d;
+        }
+
+        /* Tombol */
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 35px;
+            border-radius: 50px;
+            background: linear-gradient(135deg, #e91e4d, #ff5578);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 8px 20px rgba(217, 30, 72, 0.3);
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 12px 25px rgba(217, 30, 72, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 25px;
+            color: #a51e3d;
+            font-size: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 48px;
+            }
+
+            .hero h2 {
+                font-size: 20px;
+            }
+
+            .card {
+                padding: 30px 20px;
+            }
+
+            .card h2 {
+                font-size: 28px;
+            }
+
+            .card p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Strawberry dekorasi -->
+    <div class="strawberry s1">🍓</div>
+    <div class="strawberry s2">🍓</div>
+    <div class="strawberry s3">🍓</div>
+    <div class="strawberry s4">🍓</div>
+
+    <main class="container">
+
+        <!-- Bagian pembuka -->
+        <section class="hero">
+
+            <div class="icon">🍓</div>
+
+            <h1>Coconad</h1>
+
+            <h2>Manis seperti strawberry, indah seperti kamu ❤️</h2>
+
+            <p>
+                Sebuah halaman kecil yang dibuat khusus
+                untuk seseorang yang sangat spesial.
+            </p>
+
+        </section>
+
+
+        <!-- Pesan romantis -->
+        <section class="card">
+
+            <h2>Untuk Coconad ❤️</h2>
+
+            <p>
+                Kalau cinta bisa diibaratkan sebuah rasa,
+                mungkin rasanya seperti <span class="highlight">strawberry</span>.
+                Manis, sedikit asam, tetapi selalu membuat
+                ingin menikmatinya lagi.
+            </p>
+
+            <br>
+
+            <p>
+                Begitu juga dengan kamu, <span class="highlight">Coconad</span>.
+                Kehadiranmu membuat hari-hari biasa menjadi
+                terasa lebih indah.
+            </p>
+
+            <div class="quote">
+                "Aku tidak membutuhkan seribu alasan untuk mencintaimu.
+                Satu alasan saja sudah cukup — karena kamu adalah kamu."
+                🍓❤️
+            </div>
+
+        </section>
+
+
+        <!-- Pesan kedua -->
+        <section class="card">
+
+            <h2>Jika Aku Punya Pilihan...</h2>
+
+            <p>
+                Aku akan tetap memilih kamu.
+                Bukan hanya hari ini,
+                tapi juga besok, lusa,
+                dan setiap hari yang masih Tuhan izinkan.
+            </p>
+
+            <p style="margin-top: 20px;">
+                Karena dari sekian banyak hal indah di dunia,
+                <span class="highlight">kamu adalah salah satu
+                alasan kenapa aku tersenyum.</span>
+            </p>
+
+            <a href="#" class="button">
+                🍓 Untuk Coconad
+            </a>
+
+        </section>
+
+
+        <footer>
+            Dibuat dengan cinta untuk Coconad 🍓❤️
+            <br>
+            <span>Sweet like Strawberry</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
